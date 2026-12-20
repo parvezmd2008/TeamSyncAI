@@ -1,5 +1,7 @@
 # WhatsApp RAG Agent with LangChain and Gemini
 
+This fork follows [Muzzamil-codes/TeamSyncAI](https://github.com/Muzzamil-codes/TeamSyncAI). See [installation](#installation), [usage](#usage), or the [project structure](#project-structure). Use your own local API configuration and sample conversations when trying the project.
+
 An AI agent that analyzes WhatsApp group chats using **LangChain** (latest version), **Google Gemini**, and **Chroma** vector database to perform Retrieval-Augmented Generation (RAG) for chat analysis and todo list generation.
 
 ## Features
